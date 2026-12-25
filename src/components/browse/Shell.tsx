@@ -61,16 +61,16 @@ export function Shell<T>({ t, fields, sorts, items, count, phone, render, itemKe
           <h2 aria-live="polite" className="text-lg font-medium">{n === 1 ? count.one : fill(count.many, { n })}</h2>
           {active > 0 && <button type="button" onClick={clear} className="py-1.5 text-[0.9375rem] underline decoration-ink/30 underline-offset-4 hover:decoration-ink">{f.clear}</button>}
         </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <label className="flex items-center gap-2 text-[0.9375rem]">
+        <div className="flex items-center gap-2 max-sm:w-full max-sm:justify-between">
+          <label className="flex min-w-0 items-center gap-2 text-[0.9375rem]">
             <span className="text-muted max-sm:sr-only">{f.sort}</span>
-            <select value={get("sort")} onChange={(e) => set({ sort: e.target.value })} className="h-11 cursor-pointer rounded-full border border-ink/20 bg-transparent px-4 font-medium hover:border-ink">
+            <select value={get("sort")} onChange={(e) => set({ sort: e.target.value })} className="h-11 min-w-0 cursor-pointer rounded-full max-sm:w-full border border-ink/20 bg-transparent px-4 font-medium hover:border-ink">
               {sorts.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
             </select>
           </label>
-          <div role="group" aria-label={f.view} className="flex rounded-full bg-sand p-1">
+          <div role="group" aria-label={f.view} className="flex shrink-0 rounded-full bg-sand p-1">
             {([["", f.grid, LayoutGrid], ["map", f.map, MapIcon]] as const).map(([v, label, Icon]) => (
-              <button key={v} type="button" aria-pressed={onMap === (v === "map")} onClick={() => set({ view: v })} className={`flex h-9 items-center gap-2 rounded-full px-4 text-[0.875rem] font-medium transition-colors ${onMap === (v === "map") ? "bg-paper shadow-sm" : "text-ink/75 hover:text-ink"}`}>
+              <button key={v} type="button" aria-pressed={onMap === (v === "map")} onClick={() => set({ view: v })} className={`flex h-9 items-center gap-2 rounded-full px-3 text-[0.875rem] sm:px-4 font-medium transition-colors ${onMap === (v === "map") ? "bg-paper shadow-sm" : "text-ink/75 hover:text-ink"}`}>
                 <Icon aria-hidden className="size-4" strokeWidth={1.7} />{label}
               </button>
             ))}

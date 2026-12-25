@@ -5,6 +5,9 @@ import type { Locale } from "./config";
 export const fill = (template: string, values: Record<string, string | number>) =>
   template.replace(/\{(\w+)\}/g, (_, k: string) => String(values[k] ?? ""));
 
+/** English says "on" an island: "Homes in Saadiyat Island" becomes "Homes on Saadiyat Island". */
+export const onIsland = (text: string, area: string) => (/ Island$|^Palm /.test(area) ? text.replace(/\bin$/, "on").replace(`in ${area}`, `on ${area}`) : text);
+
 export const place = (t: Pick<Dictionary, "places">, name: string) => t.places[name] ?? name;
 
 /** "4-bed penthouse", "Studio apartment"; Arabic needs its own number agreement. */

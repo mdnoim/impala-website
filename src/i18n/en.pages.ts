@@ -187,7 +187,7 @@ const pages = {
       { t: "Handled to the handover", d: "We run the sale from the first offer until the keys change hands." },
     ],
     form: "Tell us about the property", type: "Property type", types: ["Apartment", "Villa", "Townhouse", "Commercial"], where: "Building or community", wherePlaceholder: "For example: Gate Tower, Al Reem Island", beds: "Bedrooms", bedOptions: ["Studio", "1", "2", "3", "4", "5", "6 or more"], size: "Size in sq ft", 
-    goal: "I’m thinking of", goals: ["Selling", "Renting it out", "Just curious"], send: "Ask for a valuation on WhatsApp",
+    goal: "I’m thinking of", goals: ["Selling", "Renting it out", "Just curious"], send: "Send on WhatsApp",
     greeting: "Hello Impala, I’d like a free valuation.", lines: { type: "Property: {v}", where: "Location: {v}", beds: "Bedrooms: {v}", size: "Size: {v} sq ft", goal: "Thinking of: {v}", name: "Name: {v}" },
   },
   savedPage: {

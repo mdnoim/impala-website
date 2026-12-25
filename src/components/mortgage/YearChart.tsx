@@ -67,7 +67,7 @@ export function YearChart({ rows, t, search }: { rows: Year[]; t: Dictionary["mo
           <ul className="mt-5 flex gap-6 text-[0.9375rem]">
             {(["principal", "interest"] as const).map((k) => <li key={k} className="flex items-center gap-2"><span aria-hidden className="size-3 rounded-[3px]" style={{ background: COLOR[k] }} />{names[k]}</li>)}
           </ul>
-          <div className="relative mt-6 ps-12 pb-8 sm:ps-16">
+          <div className="relative mt-6 ps-12 pb-8 sm:ps-16 rtl:ps-16">
             <div className="relative h-64 sm:h-80">
               {lines.map((v) => (
                 <div key={v} aria-hidden className={`absolute inset-x-0 border-t ${v === 0 ? "border-ink/40" : "border-line"}`} style={{ bottom: `${(v / max) * 100}%` }}>

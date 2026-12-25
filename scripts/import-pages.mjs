@@ -153,7 +153,8 @@ function project(html, slug, base) {
   const types = ["apartment", "villa", "townhouse", "penthouse", "duplex", "mansion", "office"].filter((x) => new RegExp(`\\b${x}s?\\b`, "i").test(built.match(/development of ([^.]*?) by|being built as ([^.]*?)[,.]/i)?.[0] ?? ""));
   const images = [...new Set([...html.matchAll(new RegExp(`/r2/offplan/${slug}/(?:cover|gallery)[^"' ,)&?]*\\.(?:webp|jpe?g|png)`, "g"))].map((m) => m[0]))];
   const cover = d.querySelector('img[src*="/cover"]')?.getAttribute("src");
-  const image = base?.image ?? (cover?.includes(`/${slug}/`) ? cover : images[0]) ?? null;
+  // The published cover of The WADI is a location map, so its first gallery picture leads instead.
+  const image = (slug === "the-wadi" ? images.find((i) => i.includes("gallery-1.")) : null) ?? base?.image ?? (cover?.includes(`/${slug}/`) ? cover : images[0]) ?? null;
   const overdue = /date has passed/i.test(dl.Handover?.all ?? "");
   const handoverRaw = dl.Handover?.all.match(/Q[1-4] \d{4}|(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}|\d{4}/)?.[0] ?? null;
   const ready = Boolean(dl["Move in"]) || /ready/i.test(dl.Status?.v ?? "");

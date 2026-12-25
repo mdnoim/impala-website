@@ -11,7 +11,7 @@ import { Price } from "@/components/ui/UiProvider";
 import site from "@/data/site.json";
 import type { Accent } from "@/i18n";
 import { href } from "@/i18n/config";
-import { fill } from "@/i18n/fill";
+import { fill, onIsland } from "@/i18n/fill";
 import { getAreaGuide, getAreas, getListings, getMarket, getProjects, isResidential, toHome } from "@/lib/data";
 import { date, whatsapp } from "@/lib/format";
 import { mediaUrl } from "@/lib/media";
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props) {
   const guide = await getAreaGuide(slug);
   const area = ar ? a.nameAr : a.name;
   const description = guide ? (ar ? a.noteAr : guide.dek) : fill(t.areaPage.descriptionDubai, { area });
-  return pageMeta({ locale, path: `/areas/${slug}/`, title: fill(t.areaPage.title, { area }), description, image: a.image ? mediaUrl(a.image) : undefined });
+  return pageMeta({ locale, path: `/areas/${slug}/`, title: onIsland(fill(t.areaPage.title, { area }), area), description, image: a.image ? mediaUrl(a.image) : undefined });
 }
 
 export default async function Page({ params }: Props) {
@@ -42,7 +42,7 @@ export default async function Page({ params }: Props) {
   const [guide, m, listings, projects] = await Promise.all([getAreaGuide(slug), getMarket(slug), getListings(), getProjects()]);
   const homes = listings.filter((l) => a.match.includes(l.area)).sort((p, q) => q.listedOn.localeCompare(p.listedOn));
   const offPlan = projects.filter((p) => a.match.includes(p.area) && isResidential(p));
-  const named = (h: Accent) => h.map((s) => s.replace("{area}", area)) as Accent;
+  const named = (h: Accent) => h.map((s) => onIsland(s.replace("{area}", area), area)) as Accent;
   const count = (purpose: string) => homes.filter((h) => h.purpose === purpose).length;
   const q = (list: string) => `${href(locale, `/${list}/`)}?area=${encodeURIComponent(a.match[0])}`;
   const handovers = m?.handovers && <bdi>{m.handovers}</bdi>;

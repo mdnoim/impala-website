@@ -57,7 +57,8 @@ impalarealestate.com, so copy them over **before** the domain moves to this site
 The mortgage page gives the date each rate was checked. When you change a figure in `src/lib/mortgage.ts`,
 change that date in `src/i18n/en.pages.ts` and `ar.pages.ts` too.
 
-Maps use [OpenFreeMap](https://openfreemap.org), which is free and needs no key.
+Maps use [OpenFreeMap](https://openfreemap.org), which is free and needs no key. `public/map/rtl-text.js` is
+Mapbox's open-source plugin that joins Arabic letters on the map; its licence is beside it.
 
 ## Connecting a CRM or listing feed
 

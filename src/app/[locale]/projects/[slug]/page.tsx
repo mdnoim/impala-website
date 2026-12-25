@@ -108,9 +108,9 @@ export default async function Page({ params }: Props) {
                   <tbody>
                     {d.beds.map((b) => (
                       <tr key={b.label} className="border-t border-line">
-                        <th scope="row" className="py-3.5 pe-4 text-start font-medium">{b.label === "Studio" ? x.studio : fill(x.bed, { n: parseInt(b.label) })}</th>
-                        <td className="py-3.5 pe-4">{b.size ? `${b.size[0] === b.size[1] ? number(b.size[0], locale) : `${number(b.size[0], locale)} – ${number(b.size[1], locale)}`} ${t.listing.sqft}` : "–"}</td>
-                        <td className="py-3.5 pe-4 font-medium">{b.price ? <><Price aed={b.price[0]} />{b.price[1] > b.price[0] && <> – <Price aed={b.price[1]} /></>}</> : "–"}</td>
+                        <th scope="row" className="py-3.5 pe-4 whitespace-nowrap text-start font-medium">{b.label === "Studio" ? x.studio : fill(x.bed, { n: parseInt(b.label) })}</th>
+                        <td className="py-3.5 pe-4 whitespace-nowrap">{b.size ? `${b.size[0] === b.size[1] ? number(b.size[0], locale) : `${number(b.size[0], locale)} – ${number(b.size[1], locale)}`} ${t.listing.sqft}` : "–"}</td>
+                        <td className="py-3.5 pe-4 font-medium whitespace-nowrap">{b.price ? <><Price aed={b.price[0]} />{b.price[1] > b.price[0] && <> – <Price aed={b.price[1]} /></>}</> : "–"}</td>
                         <td className="py-3.5">{b.available ?? "–"}</td>
                       </tr>
                     ))}
