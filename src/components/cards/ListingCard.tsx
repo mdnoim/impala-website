@@ -6,24 +6,26 @@ import { href, type Locale } from "@/i18n/config";
 import { fill, homeTitle, place } from "@/i18n/fill";
 import { SaveButton } from "@/components/ui/SaveButton";
 import { Price } from "@/components/ui/UiProvider";
-import { mediaUrl } from "@/lib/data";
+import { mediaUrl } from "@/lib/media";
 import { number } from "@/lib/format";
-import type { Listing } from "@/lib/types";
+import type { Home } from "@/lib/types";
 
-export function ListingCard({ listing: l, locale, t }: { listing: Listing; locale: Locale; t: Dictionary }) {
+export type HomeText = Pick<Dictionary, "listing" | "types" | "places">;
+
+export function ListingCard({ listing: l, locale, t }: { listing: Home; locale: Locale; t: HomeText }) {
   const title = homeTitle(t, locale, l.beds, l.type);
   const where = [l.building, place(t, l.area)].filter(Boolean).join(locale === "ar" ? "، " : ", ");
   const name = fill(t.listing.alt, { title, place: where });
   const facts = [
     ...(l.beds ? [{ Icon: BedDouble, v: l.beds, u: l.beds === 1 ? t.listing.bed : t.listing.beds }] : []),
-    { Icon: Bath, v: l.baths, u: l.baths === 1 ? t.listing.bath : t.listing.baths },
+    ...(l.baths ? [{ Icon: Bath, v: l.baths, u: l.baths === 1 ? t.listing.bath : t.listing.baths }] : []),
     { Icon: Maximize, v: number(l.sizeSqft, locale), u: t.listing.sqft },
   ];
   return (
     <article className="group relative">
       <div className="relative aspect-[5/4] overflow-hidden rounded-card bg-sand">
         <Image
-          src={mediaUrl(l.images[0])}
+          src={mediaUrl(l.image)}
           alt={name}
           fill
           sizes="(min-width: 1024px) 27rem, (min-width: 640px) 46vw, 92vw"

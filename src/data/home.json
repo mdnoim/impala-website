@@ -34,5 +34,13 @@
     "total-cost-buying-off-plan-uae",
     "title-deed-dubai-abu-dhabi"
   ],
-  "dubaiImage": "/r2/offplan/amali-residences-at-business-bay/cover.webp"
+  "dubaiImage": "/r2/offplan/amali-residences-at-business-bay/cover.webp",
+  "prime": {
+    "project": "four-seasons-private-residences-abu-dhabi-at-saadiyat-beach",
+    "image": "/r2/offplan/four-seasons-private-residences-abu-dhabi-at-saadiyat-beach/cover-2026-10-beach-mansion.webp"
+  },
+  "commercial": {
+    "project": "hq-by-rove",
+    "image": "/r2/offplan/hq-by-rove/cover.webp"
+  }
 }

@@ -6,7 +6,7 @@ import { fill } from "@/i18n/fill";
 import { AccentHeading } from "@/components/ui/AccentHeading";
 import { ArrowLink } from "@/components/ui/ArrowLink";
 import { Reveal } from "@/components/ui/Motion";
-import { mediaUrl } from "@/lib/data";
+import { mediaUrl } from "@/lib/media";
 import type { Area } from "@/lib/types";
 
 /** Eight tiles: 7+5, 4+4+4, then 5+4+3 across a twelve-column grid. */
@@ -25,7 +25,7 @@ export function Areas({ areas, homes, dubaiImage, locale, t }: { areas: Area[]; 
         href: `/areas/${a.slug}/`,
       };
     }),
-    { key: "dubai", name: t.areas.dubai, note: t.areas.dubaiNote, meta: t.areas.dubaiMeta, image: dubaiImage, href: "/off-plan/dubai/" },
+    { key: "dubai", name: t.areas.dubai, note: t.areas.dubaiNote, meta: t.areas.dubaiMeta, image: dubaiImage, href: "/areas/#dubai" },
   ];
   return (
     <section className="shell py-18 lg:py-32">

@@ -5,7 +5,7 @@ import { fill } from "@/i18n/fill";
 import { AccentHeading } from "@/components/ui/AccentHeading";
 import { ArrowLink } from "@/components/ui/ArrowLink";
 import { Reveal } from "@/components/ui/Motion";
-import { mediaUrl } from "@/lib/data";
+import { mediaUrl } from "@/lib/media";
 
 export function Why({ image, credit, locale, t }: { image: string; credit: string; locale: Locale; t: Dictionary }) {
   return (

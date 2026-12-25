@@ -1,7 +1,7 @@
 import site from "@/data/site.json";
-import type { Locale } from "@/i18n/config";
-import { mediaUrl } from "./data";
-import type { Listing } from "./types";
+import { href, type Locale } from "@/i18n/config";
+import { mediaUrl } from "./media";
+import type { Home, Listing } from "./types";
 
 const abs = (p: string) => (p.startsWith("http") ? p : site.url + p);
 
@@ -29,13 +29,13 @@ export const agencySchema = (locale: Locale) => ({
   sameAs: Object.values(site.social),
 });
 
-export const listingSchema = (l: Listing) => ({
+export const listingSchema = (l: Home | Listing) => ({
   "@type": "RealEstateListing",
   "@id": `${site.url}/listing/${l.id}/#listing`,
   url: `${site.url}/listing/${l.id}/`,
-  name: l.title,
+  name: "title" in l ? l.title : [l.building, l.area].filter(Boolean).join(", "),
   datePosted: l.listedOn,
-  image: abs(mediaUrl(l.images[0])),
+  image: abs(mediaUrl("images" in l ? l.images[0] : l.image)),
   offers: {
     "@type": "Offer",
     price: l.price,
@@ -46,6 +46,11 @@ export const listingSchema = (l: Listing) => ({
     }),
     offeredBy: { "@id": `${site.url}/#agency` },
   },
+});
+
+export const breadcrumbSchema = (locale: Locale, trail: [name: string, path: string][]) => ({
+  "@type": "BreadcrumbList",
+  itemListElement: trail.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: site.url + href(locale, path) })),
 });
 
 /** JSON-LD is written into a script tag, so any "<" in the data must be escaped. */

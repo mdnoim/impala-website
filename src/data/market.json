@@ -1,0 +1,138 @@
+{
+ "palm-jumeirah": {
+  "selling": 12,
+  "from": 2438000,
+  "median": 17300444,
+  "handovers": "2026–2029",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "dubai-marina": {
+  "selling": 11,
+  "from": 1727888,
+  "median": 4188800,
+  "handovers": "2026–2029",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "downtown-dubai": {
+  "selling": 6,
+  "from": 1565000,
+  "median": 4290587,
+  "handovers": "2026–2030",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "business-bay": {
+  "selling": 48,
+  "from": 909300,
+  "median": 2771600,
+  "handovers": "2026–2031",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "dubai-hills": {
+  "selling": 12,
+  "from": 1680888,
+  "median": 2068645,
+  "handovers": "2026–2029",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "dubai-creek-harbour": {
+  "selling": 13,
+  "from": 2822888,
+  "median": 4087888,
+  "handovers": "2026–2030",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "dubai-islands": {
+  "selling": 70,
+  "from": 1482477,
+  "median": 2584591,
+  "handovers": "2026–2030",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "dubai-south": {
+  "selling": 44,
+  "from": 557617,
+  "median": 1064088,
+  "handovers": "2026–2029",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "jvc": {
+  "selling": 97,
+  "from": 547800,
+  "median": 1163555,
+  "handovers": "2026–2029",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "saadiyat-island": {
+  "selling": 10,
+  "from": 1001700,
+  "median": 7467376,
+  "handovers": "2027–2031",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "yas-island": {
+  "selling": 16,
+  "from": 699000,
+  "median": 3112894,
+  "handovers": "2026–2031",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "al-maryah-island": {
+  "selling": 5,
+  "from": 2071558,
+  "median": 3700000,
+  "handovers": "2028–2031",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "fahid-island": {
+  "selling": 3,
+  "from": 4588027,
+  "median": null,
+  "handovers": "2029",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "al-reem-island": {
+  "selling": 27,
+  "from": 1100000,
+  "median": 1913777,
+  "handovers": "2027–2031",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "hudayriyat-island": {
+  "selling": 5,
+  "from": 3211000,
+  "median": 26633000,
+  "handovers": "2027–2030",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "ghantoot": {
+  "selling": 2,
+  "from": 7675000,
+  "median": null,
+  "handovers": "2029",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ },
+ "ramhan-island": {
+  "selling": 1,
+  "from": 3424888,
+  "median": null,
+  "handovers": "2028",
+  "serviceCharge": null,
+  "asOf": "2026-12-24"
+ }
+}

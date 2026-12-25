@@ -5,9 +5,9 @@ import { ListingCard } from "@/components/cards/ListingCard";
 import { AccentHeading } from "@/components/ui/AccentHeading";
 import { ArrowLink } from "@/components/ui/ArrowLink";
 import { Reveal } from "@/components/ui/Motion";
-import type { Listing } from "@/lib/types";
+import type { Home } from "@/lib/types";
 
-export function Featured({ listings, counts, locale, t }: { listings: Listing[]; counts: { sale: number; rent: number }; locale: Locale; t: Dictionary }) {
+export function Featured({ listings, counts, locale, t }: { listings: Home[]; counts: { sale: number; rent: number }; locale: Locale; t: Dictionary }) {
   return (
     <section className="shell pt-18 pb-18 lg:pt-32 lg:pb-32">
       <Reveal className="grid gap-6 lg:grid-cols-[1.5fr_1fr] lg:items-end">

@@ -8,7 +8,7 @@ import { AccentHeading } from "@/components/ui/AccentHeading";
 import { ArrowLink } from "@/components/ui/ArrowLink";
 import { BrandIcon } from "@/components/ui/icons";
 import { Reveal } from "@/components/ui/Motion";
-import { mediaUrl } from "@/lib/data";
+import { mediaUrl } from "@/lib/media";
 import { whatsapp } from "@/lib/format";
 import type { Agent } from "@/lib/types";
 

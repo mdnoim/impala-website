@@ -23,7 +23,7 @@ export function OffPlan({ projects, locale, t }: { projects: Project[]; locale: 
           <Rail label={o.list} prev={o.prev} next={o.next}>
             {projects.map((p) => (
               <li key={p.slug} className="w-[min(78vw,20.5rem)] shrink-0 snap-start">
-                <ProjectCard project={p} locale={locale} t={t} />
+                <ProjectCard tone="dark" project={p} locale={locale} t={t} />
               </li>
             ))}
           </Rail>

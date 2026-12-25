@@ -51,7 +51,7 @@ interface Ui {
   locale: Locale;
   currency: Currency;
   setCurrency: (c: Currency) => void;
-  price: (aed: number) => string;
+  price: (aed: number, exact?: boolean) => string;
   saved: string[];
   toggleSaved: (id: string) => void;
 }
@@ -68,7 +68,7 @@ export function UiProvider({ locale, rate, children }: { locale: Locale; rate: n
   }, []);
 
   const value = useMemo<Ui>(
-    () => ({ locale, currency, setCurrency: currencyStore.set, price: (aed) => formatPrice(aed, currency, rate, locale), saved, toggleSaved }),
+    () => ({ locale, currency, setCurrency: currencyStore.set, price: (aed, exact) => formatPrice(aed, currency, rate, locale, exact), saved, toggleSaved }),
     [locale, currency, rate, saved, toggleSaved],
   );
   return <Context value={value}>{children}</Context>;
@@ -80,7 +80,7 @@ export function useUi() {
   return ui;
 }
 
-/** A price in whichever currency the visitor picked. */
-export function Price({ aed }: { aed: number }) {
-  return <bdi>{useUi().price(aed)}</bdi>;
+/** A price in whichever currency the visitor picked. `exact` is for small amounts, such as a price per sq ft. */
+export function Price({ aed, exact }: { aed: number; exact?: boolean }) {
+  return <bdi>{useUi().price(aed, exact)}</bdi>;
 }

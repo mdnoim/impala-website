@@ -1,11 +1,246 @@
 [
-  { "slug": "saadiyat-island", "name": "Saadiyat Island", "nameAr": "جزيرة السعديات", "emirate": "Abu Dhabi", "image": "/r2/offplan/the-row-saadiyat/cover.webp", "note": "Museums, long beaches and the emirate’s prime addresses.", "noteAr": "متاحف وشواطئ ممتدة وأرقى عناوين الإمارة.", "home": true },
-  { "slug": "yas-island", "name": "Yas Island", "nameAr": "جزيرة ياس", "emirate": "Abu Dhabi", "image": "/r2/offplan/the-canopies-sanctuary/cover-2026-11-aerial.webp", "note": "Abu Dhabi’s entertainment island.", "noteAr": "جزيرة الترفيه في أبوظبي.", "home": true },
-  { "slug": "al-reem-island", "name": "Al Reem Island", "nameAr": "جزيرة الريم", "emirate": "Abu Dhabi", "image": "/r2/offplan/marsa-view/cover.webp", "note": "Waterfront towers, 600 metres from the city.", "noteAr": "أبراج على الواجهة المائية تبعد 600 متر عن المدينة.", "home": true },
-  { "slug": "hudayriyat-island", "name": "Hudayriyat Island", "nameAr": "جزيرة الحديريات", "emirate": "Abu Dhabi", "image": "/r2/offplan/bashayer/cover.webp", "note": "Sport, leisure and new villas by Modon.", "noteAr": "رياضة وترفيه وفلل جديدة من مدن.", "home": true },
-  { "slug": "fahid-island", "name": "Fahid Island", "nameAr": "جزيرة فاهد", "emirate": "Abu Dhabi", "image": "/r2/offplan/fahid-beach-terraces/cover.jpg", "note": "Aldar’s wellness island, between Yas and Saadiyat.", "noteAr": "جزيرة العافية من الدار بين ياس والسعديات.", "home": true },
-  { "slug": "al-maryah-island", "name": "Al Maryah Island", "nameAr": "جزيرة الماريه", "emirate": "Abu Dhabi", "image": "/r2/offplan/jumeirah-residences-at-al-maryah-island/cover.webp", "note": "The financial centre, now a place to live.", "noteAr": "المركز المالي الذي أصبح عنواناً للسكن.", "home": true },
-  { "slug": "ghantoot", "name": "Ghantoot & Al Jurf", "nameAr": "غنتوت والجرف", "emirate": "Abu Dhabi", "image": "/r2/offplan/jacob-and-co-beachfront-living/cover.jpeg", "note": "Freehold coastline between two cities.", "noteAr": "ساحل للتملك الحر بين مدينتين.", "home": true },
-  { "slug": "jubail-island", "name": "Jubail Island", "nameAr": "جزيرة الجبيل", "emirate": "Abu Dhabi", "image": null, "note": "Low-density villas among the mangroves.", "noteAr": "فلل منخفضة الكثافة بين أشجار القرم.", "home": false },
-  { "slug": "ramhan-island", "name": "Ramhan Island", "nameAr": "جزيرة رمحان", "emirate": "Abu Dhabi", "image": null, "note": "Marina apartments and beachfront villas.", "noteAr": "شقق على المارينا وفلل على الشاطئ.", "home": false }
+  {
+    "slug": "saadiyat-island",
+    "name": "Saadiyat Island",
+    "nameAr": "جزيرة السعديات",
+    "emirate": "Abu Dhabi",
+    "image": "/r2/offplan/the-row-saadiyat/cover.webp",
+    "note": "Museums, long beaches and the emirate’s prime addresses.",
+    "noteAr": "متاحف وشواطئ ممتدة وأرقى عناوين الإمارة.",
+    "home": true,
+    "match": [
+      "Saadiyat Island"
+    ]
+  },
+  {
+    "slug": "yas-island",
+    "name": "Yas Island",
+    "nameAr": "جزيرة ياس",
+    "emirate": "Abu Dhabi",
+    "image": "/r2/offplan/the-canopies-sanctuary/cover-2026-11-aerial.webp",
+    "note": "Abu Dhabi’s entertainment island.",
+    "noteAr": "جزيرة الترفيه في أبوظبي.",
+    "home": true,
+    "match": [
+      "Yas Island"
+    ]
+  },
+  {
+    "slug": "al-reem-island",
+    "name": "Al Reem Island",
+    "nameAr": "جزيرة الريم",
+    "emirate": "Abu Dhabi",
+    "image": "/r2/offplan/marsa-view/cover.webp",
+    "note": "Waterfront towers, 600 metres from the city.",
+    "noteAr": "أبراج على الواجهة المائية تبعد 600 متر عن المدينة.",
+    "home": true,
+    "match": [
+      "Al Reem Island"
+    ]
+  },
+  {
+    "slug": "hudayriyat-island",
+    "name": "Hudayriyat Island",
+    "nameAr": "جزيرة الحديريات",
+    "emirate": "Abu Dhabi",
+    "image": "/r2/offplan/bashayer/cover.webp",
+    "note": "Sport, leisure and new villas by Modon.",
+    "noteAr": "رياضة وترفيه وفلل جديدة من مدن.",
+    "home": true,
+    "match": [
+      "Hudayriyat Island"
+    ]
+  },
+  {
+    "slug": "fahid-island",
+    "name": "Fahid Island",
+    "nameAr": "جزيرة فاهد",
+    "emirate": "Abu Dhabi",
+    "image": "/r2/offplan/fahid-beach-terraces/cover.jpg",
+    "note": "Aldar’s wellness island, between Yas and Saadiyat.",
+    "noteAr": "جزيرة العافية من الدار بين ياس والسعديات.",
+    "home": true,
+    "match": [
+      "Fahid Island"
+    ]
+  },
+  {
+    "slug": "al-maryah-island",
+    "name": "Al Maryah Island",
+    "nameAr": "جزيرة الماريه",
+    "emirate": "Abu Dhabi",
+    "image": "/r2/offplan/jumeirah-residences-at-al-maryah-island/cover.webp",
+    "note": "The financial centre, now a place to live.",
+    "noteAr": "المركز المالي الذي أصبح عنواناً للسكن.",
+    "home": true,
+    "match": [
+      "Al Maryah Island"
+    ]
+  },
+  {
+    "slug": "ghantoot",
+    "name": "Ghantoot & Al Jurf",
+    "nameAr": "غنتوت والجرف",
+    "emirate": "Abu Dhabi",
+    "image": "/r2/offplan/jacob-and-co-beachfront-living/cover.jpeg",
+    "note": "Freehold coastline between two cities.",
+    "noteAr": "ساحل للتملك الحر بين مدينتين.",
+    "home": true,
+    "match": [
+      "Ghantoot",
+      "Al Jurf"
+    ]
+  },
+  {
+    "slug": "jubail-island",
+    "name": "Jubail Island",
+    "nameAr": "جزيرة الجبيل",
+    "emirate": "Abu Dhabi",
+    "image": "/r2/listings/17032474/876625896.jpg",
+    "note": "Low-density villas among the mangroves.",
+    "noteAr": "فلل منخفضة الكثافة بين أشجار القرم.",
+    "home": false,
+    "match": [
+      "Jubail Island"
+    ]
+  },
+  {
+    "slug": "ramhan-island",
+    "name": "Ramhan Island",
+    "nameAr": "جزيرة رمحان",
+    "emirate": "Abu Dhabi",
+    "image": "/r2/offplan/ramhan-marina-the-harbour/cover-2026-11-marina.webp",
+    "note": "Marina apartments and beachfront villas.",
+    "noteAr": "شقق على المارينا وفلل على الشاطئ.",
+    "home": false,
+    "match": [
+      "Ramhan Island"
+    ]
+  },
+  {
+    "slug": "palm-jumeirah",
+    "name": "Palm Jumeirah",
+    "nameAr": "نخلة جميرا",
+    "emirate": "Dubai",
+    "image": "/r2/offplan/passo-by-beyond/cover.jpg",
+    "imageCredit": "Passo by Beyond",
+    "note": "",
+    "noteAr": "",
+    "home": false,
+    "match": [
+      "Palm Jumeirah"
+    ]
+  },
+  {
+    "slug": "downtown-dubai",
+    "name": "Downtown Dubai",
+    "nameAr": "وسط مدينة دبي",
+    "emirate": "Dubai",
+    "image": "/r2/offplan/binghatti-skyblade/cover.jpg",
+    "imageCredit": "Binghatti Skyblade",
+    "note": "",
+    "noteAr": "",
+    "home": false,
+    "match": [
+      "Downtown Dubai"
+    ]
+  },
+  {
+    "slug": "dubai-marina",
+    "name": "Dubai Marina",
+    "nameAr": "دبي مارينا",
+    "emirate": "Dubai",
+    "image": "/r2/offplan/residences-du-port-autograph-collection/cover.jpg",
+    "imageCredit": "Residences Du Port Autograph Collection",
+    "note": "",
+    "noteAr": "",
+    "home": false,
+    "match": [
+      "Dubai Marina"
+    ]
+  },
+  {
+    "slug": "business-bay",
+    "name": "Business Bay",
+    "nameAr": "الخليج التجاري",
+    "emirate": "Dubai",
+    "image": "/r2/offplan/eywa-way-of-water/cover.webp",
+    "imageCredit": "Eywa Way of Water",
+    "note": "",
+    "noteAr": "",
+    "home": false,
+    "match": [
+      "Business Bay"
+    ]
+  },
+  {
+    "slug": "dubai-hills",
+    "name": "Dubai Hills",
+    "nameAr": "دبي هيلز",
+    "emirate": "Dubai",
+    "image": "/r2/offplan/greencrest/cover.webp",
+    "imageCredit": "Greencrest",
+    "note": "",
+    "noteAr": "",
+    "home": false,
+    "match": [
+      "Dubai Hills"
+    ]
+  },
+  {
+    "slug": "dubai-creek-harbour",
+    "name": "Dubai Creek Harbour",
+    "nameAr": "مرسى خور دبي",
+    "emirate": "Dubai",
+    "image": "/r2/offplan/valia/cover.webp",
+    "imageCredit": "Valia",
+    "note": "",
+    "noteAr": "",
+    "home": false,
+    "match": [
+      "Dubai Creek Harbour"
+    ]
+  },
+  {
+    "slug": "dubai-islands",
+    "name": "Dubai Islands",
+    "nameAr": "جزر دبي",
+    "emirate": "Dubai",
+    "image": "/r2/offplan/the-bay-interiors-by-missoni/cover.webp",
+    "imageCredit": "The Bay Interiors by Missoni",
+    "note": "",
+    "noteAr": "",
+    "home": false,
+    "match": [
+      "Dubai Islands"
+    ]
+  },
+  {
+    "slug": "dubai-south",
+    "name": "Dubai South",
+    "nameAr": "دبي الجنوب",
+    "emirate": "Dubai",
+    "image": "/r2/offplan/hayat-8/cover.webp",
+    "imageCredit": "Hayat 8",
+    "note": "",
+    "noteAr": "",
+    "home": false,
+    "match": [
+      "Dubai South"
+    ]
+  },
+  {
+    "slug": "jvc",
+    "name": "Jumeirah Village Circle",
+    "nameAr": "قرية جميرا الدائرية",
+    "emirate": "Dubai",
+    "image": "/r2/offplan/beverly-crown/cover.webp",
+    "imageCredit": "Beverly Crown",
+    "note": "",
+    "noteAr": "",
+    "home": false,
+    "match": [
+      "JVC (Jumeirah Village Circle)"
+    ]
+  }
 ]

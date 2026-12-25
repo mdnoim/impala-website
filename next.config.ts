@@ -13,7 +13,14 @@ const nextConfig: NextConfig = {
   },
   // English lives at the root, Arabic under /ar. Both are rendered from app/[locale].
   async redirects() {
-    return [{ source: "/en/:path*", destination: "/:path*", permanent: true }];
+    return [
+      { source: "/en/:path*", destination: "/:path*", permanent: true },
+      // Prime homes used to have their own address; each one is now a project page.
+      { source: "/prime/:slug/", destination: "/projects/:slug/", permanent: true },
+      { source: "/ar/prime/:slug/", destination: "/ar/projects/:slug/", permanent: true },
+      { source: "/off-plan/dubai/", destination: "/off-plan/?emirate=Dubai", permanent: true },
+      { source: "/off-plan/abu-dhabi/", destination: "/off-plan/?emirate=Abu%20Dhabi", permanent: true },
+    ];
   },
   async rewrites() {
     return {

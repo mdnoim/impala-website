@@ -11,7 +11,7 @@ import { Team } from "@/components/home/Team";
 import { Why } from "@/components/home/Why";
 import { dictionary } from "@/i18n";
 import { href, isLocale } from "@/i18n/config";
-import { getAgents, getAreas, getHome, getListings, getSearchIndex, getServices } from "@/lib/data";
+import { getAgents, getAreas, getHome, getListings, getSearchIndex, getServices, toHome } from "@/lib/data";
 import { agencySchema, jsonLd, listingSchema } from "@/lib/schema";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -43,7 +43,7 @@ export default async function Home({ params }: Props) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd([agencySchema(locale), ...home.listings.map(listingSchema)]) }} />
       <Hero image={home.hero.image} credit={home.hero.credit} rows={rows} locale={locale} t={t} />
-      <Featured listings={home.listings} counts={counts} locale={locale} t={t} />
+      <Featured listings={home.listings.map(toHome)} counts={counts} locale={locale} t={t} />
       <OffPlan projects={home.projects} locale={locale} t={t} />
       <Areas areas={areas.filter((a) => a.home && a.image)} homes={homes} dubaiImage={home.dubaiImage} locale={locale} t={t} />
       <Services services={services} locale={locale} t={t} />

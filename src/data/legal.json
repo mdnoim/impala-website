@@ -1,0 +1,735 @@
+{
+ "privacy": {
+  "title": "Privacy Policy",
+  "effective": "26 November 2026",
+  "intro": [
+   {
+    "t": "p",
+    "h": "Your privacy is important to us. This Privacy Policy explains how we collect, use, disclose, and protect your personal information when you visit our website, contact us, or use our services. By accessing our services or using our website, you agree to the terms of this Privacy Policy."
+   }
+  ],
+  "sections": [
+   {
+    "id": "1-who-we-are",
+    "title": "1. Who we are",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Impala Real Estate is a licensed real estate agency based in Abu Dhabi, United Arab Emirates. We offer a range of property-related services including sales, leasing, property management, and investment advisory."
+     }
+    ]
+   },
+   {
+    "id": "2-information-we-collect",
+    "title": "2. Information we collect",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "We may collect the following types of personal data:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Contact information:</strong> full name, email address, phone number, mailing address.",
+       "<strong>Property preferences:</strong> type, location, budget, and purpose (buy / rent / invest).",
+       "<strong>Identification data:</strong> Emirates ID and passport details, only where required for transactions.",
+       "<strong>Transaction data:</strong> purchase history, lease agreements, payment records.",
+       "<strong>Finance information you choose to give:</strong> where you live, your monthly income band, your monthly loan and card payments, the cash you have ready, whether you hold a bank pre-approval, and the figures from our calculators.",
+       "<strong>Website usage data:</strong> IP address, browser type, pages visited, time on site (via cookies and analytics tools)."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "3-how-we-use-your-information",
+    "title": "3. How we use your information",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "To respond to enquiries and provide the services you request.",
+       "To facilitate property transactions and communicate with you.",
+       "To answer a finance enquiry and, if you agree, introduce you to our mortgage expert.",
+       "To send property alerts, newsletters and promotional materials — only where you have opted in.",
+       "To improve our website and customer experience.",
+       "To comply with our legal obligations under UAE law."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "4-sharing-your-information",
+    "title": "4. Sharing your information",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "We do not sell your personal information. We may share your data with:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Government authorities, where legally required.",
+       "Third-party service providers (legal advisors, marketing agencies, IT support) bound by confidentiality.",
+       "Property developers, landlords, or buyers / sellers as part of a real estate transaction in which you are a party.",
+       "Our mortgage expert, at a separate mortgage firm, when you have agreed that we may pass your details on."
+      ]
+     },
+     {
+      "t": "p",
+      "h": "Impala Real Estate is a licensed real-estate brokerage, not a bank or mortgage broker. If you ask us to, we introduce you to our mortgage expert, who works at a separate mortgage firm. Impala may receive a referral fee from that firm when a buyer we introduce takes a home loan. It does not change the rate or fees you are offered, and you are free to use any bank or broker."
+     }
+    ]
+   },
+   {
+    "id": "5-data-security",
+    "title": "5. Data security",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "We implement appropriate technical and organisational measures to protect your personal information from unauthorised access, alteration, disclosure or destruction. However, while we strive to protect your data, we cannot guarantee complete security — particularly for data transmitted over the internet."
+     }
+    ]
+   },
+   {
+    "id": "6-cookies-and-tracking-technologies",
+    "title": "6. Cookies and tracking technologies",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Our website uses cookies and similar technologies to enhance your browsing experience and collect website usage data. You can manage your cookie preferences through your browser settings. See our <a href=\"/legal/cookies/\">Cookie Policy</a> for full details."
+     }
+    ]
+   },
+   {
+    "id": "7-your-rights",
+    "title": "7. Your rights",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Subject to applicable UAE data protection laws (including UAE Federal Decree-Law No. 45 of 2021), you have the right to:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Access, update, or delete your personal information.",
+       "Withdraw consent to data processing where applicable.",
+       "Object to direct marketing communications."
+      ]
+     },
+     {
+      "t": "p",
+      "h": "To exercise these rights, contact us using the details below or see our <a href=\"/legal/data-deletion/\">Data Deletion Policy</a>."
+     }
+    ]
+   },
+   {
+    "id": "8-third-party-links",
+    "title": "8. Third-party links",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Our website may contain links to third-party websites. We are not responsible for the privacy practices of those websites. We encourage you to review their privacy policies before providing any personal data."
+     }
+    ]
+   },
+   {
+    "id": "9-changes-to-this-policy",
+    "title": "9. Changes to this policy",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with a revised \"Effective Date.\" Continued use of our services after updates constitutes your acceptance of the revised policy."
+     }
+    ]
+   },
+   {
+    "id": "10-contact-us",
+    "title": "10. Contact us",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "If you have any questions or concerns about this Privacy Policy or how we handle your data, please contact:"
+     },
+     {
+      "t": "p",
+      "h": "Impala Real Estate Registered as IMPALA REAL ESTATE - L.L.C - O.P.C Office 702, Wadi Al Niyabiyah St, Al Nahyan, Abu Dhabi, United Arab Emirates 📞 +971 55 169 8584 · +971 2 447 8017 ✉ info@impalarealestate.ae"
+     }
+    ]
+   }
+  ]
+ },
+ "terms": {
+  "title": "Terms & Conditions",
+  "effective": "26 November 2026",
+  "intro": [
+   {
+    "t": "p",
+    "h": "By accessing or using this website (the “Site”) or any of our services, you agree to be bound by the following Terms and Conditions. Please read them carefully before using our website or engaging our services."
+   }
+  ],
+  "sections": [
+   {
+    "id": "1-company-information",
+    "title": "1. Company information",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Impala Real Estate is a licensed real estate brokerage operating in Abu Dhabi, United Arab Emirates. We offer property sales, leasing, property management, off-plan investment advisory, and related real estate consultancy."
+     }
+    ]
+   },
+   {
+    "id": "2-acceptance-of-terms",
+    "title": "2. Acceptance of terms",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "By accessing this website or using any of our services, you confirm that you are at least 18 years old and legally capable of entering into binding agreements. If you do not agree with any part of these Terms, you must not use our website or services."
+     }
+    ]
+   },
+   {
+    "id": "3-use-of-the-website",
+    "title": "3. Use of the website",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "You agree to use the website only for lawful purposes and in a manner that does not infringe the rights of, restrict, or inhibit the use of the site by any third party. You must not:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Post or transmit any unlawful, threatening, defamatory, obscene or otherwise objectionable material.",
+       "Attempt to gain unauthorised access to any part of the site.",
+       "Use the site to conduct or promote any illegal activity."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "4-property-listings",
+    "title": "4. Property listings",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "All property listings and related content on our website are provided for informational purposes only. While we make reasonable efforts to keep listings accurate and up to date, we do not guarantee the completeness, accuracy or availability of any property. All prices, availability and details are subject to change without notice."
+     }
+    ]
+   },
+   {
+    "id": "5-mortgage-introductions",
+    "title": "5. Mortgage introductions",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Impala Real Estate is a licensed real-estate brokerage, not a bank or mortgage broker. If you ask us to, we introduce you to our mortgage expert, who works at a separate mortgage firm. Impala may receive a referral fee from that firm when a buyer we introduce takes a home loan. It does not change the rate or fees you are offered, and you are free to use any bank or broker."
+     }
+    ]
+   },
+   {
+    "id": "6-intellectual-property",
+    "title": "6. Intellectual property",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "All content on this website — including text, images, logos, designs, graphics and property data — is the intellectual property of Impala Real Estate or its licensors and is protected by UAE copyright and trademark laws. You may not copy, reproduce, distribute or create derivative works without our written permission."
+     }
+    ]
+   },
+   {
+    "id": "7-third-party-links",
+    "title": "7. Third-party links",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Our website may contain links to third-party websites. These links are provided for your convenience only. We are not responsible for the content, privacy policies or practices of any linked websites."
+     }
+    ]
+   },
+   {
+    "id": "8-disclaimer-of-warranties",
+    "title": "8. Disclaimer of warranties",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "We provide this website and its content on an \"as is\" and \"as available\" basis. We do not guarantee that the website will be uninterrupted, error-free or free of viruses or other harmful components. Impala Real Estate makes no representations or warranties of any kind, express or implied, regarding the use or the results of the site in terms of correctness, accuracy or reliability."
+     }
+    ]
+   },
+   {
+    "id": "9-limitation-of-liability",
+    "title": "9. Limitation of liability",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "To the fullest extent permitted under UAE law, Impala Real Estate shall not be liable for any direct, indirect, incidental, special or consequential damages arising from:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Use of, or inability to use, the website.",
+       "Any errors or inaccuracies in property listings.",
+       "Unauthorised access to or alteration of your data.",
+       "Any third-party links or services used in connection with our website."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "10-indemnity",
+    "title": "10. Indemnity",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "You agree to indemnify and hold Impala Real Estate, its employees, agents and affiliates harmless from any claim or demand, including reasonable legal fees, arising out of your use of the website or your violation of these Terms."
+     }
+    ]
+   },
+   {
+    "id": "11-governing-law-and-jurisdiction",
+    "title": "11. Governing law and jurisdiction",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "These Terms shall be governed by and interpreted in accordance with the laws of the United Arab Emirates. Any disputes arising out of or in connection with these Terms shall be subject to the exclusive jurisdiction of the courts of Abu Dhabi."
+     }
+    ]
+   },
+   {
+    "id": "12-modifications-to-the-terms",
+    "title": "12. Modifications to the terms",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "We reserve the right to modify these Terms and Conditions at any time. Any changes will be effective immediately upon posting on this page. Continued use of the website after changes are posted constitutes your acceptance of the revised Terms."
+     }
+    ]
+   },
+   {
+    "id": "13-contact",
+    "title": "13. Contact",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Impala Real Estate Registered as IMPALA REAL ESTATE - L.L.C - O.P.C Office 702, Wadi Al Niyabiyah St, Al Nahyan, Abu Dhabi, United Arab Emirates ✉ info@impalarealestate.ae"
+     }
+    ]
+   }
+  ]
+ },
+ "complaints": {
+  "title": "Complaints Procedure",
+  "effective": "16 September 2025",
+  "intro": [
+   {
+    "t": "p",
+    "h": "Impala Real Estate is committed to providing the highest standard of service. If at any point you feel we have fallen short, we want to know — and we want to make it right. This page explains how to raise a complaint and what to expect from us."
+   }
+  ],
+  "sections": [
+   {
+    "id": "1-how-to-raise-a-complaint",
+    "title": "1. How to raise a complaint",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Complaints can be submitted through any of the following channels:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Email:</strong> info@impalarealestate.ae with the subject line \"Formal Complaint\".",
+       "<strong>In writing:</strong> Office 702, Wadi Al Niyabiyah St, Al Nahyan, Abu Dhabi, United Arab Emirates — addressed to \"Managing Director\".",
+       "<strong>By phone:</strong> +971 55 169 8584 — ask to speak to the senior advisor handling your matter, or to the operations manager."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2-information-to-include",
+    "title": "2. Information to include",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Your full name and contact details.",
+       "The property reference, contract or transaction relevant to the complaint (if applicable).",
+       "The name of the advisor or department involved.",
+       "A clear description of the issue and the dates involved.",
+       "Supporting documentation where available (emails, contracts, photographs).",
+       "The resolution you are seeking."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "3-our-response-timeline",
+    "title": "3. Our response timeline",
+    "blocks": [
+     {
+      "t": "table",
+      "caption": null,
+      "head": [
+       "Stage",
+       "What happens",
+       "Timeline"
+      ],
+      "rows": [
+       [
+        "Acknowledgement",
+        "We confirm receipt and assign a case reference",
+        "Within 2 business days"
+       ],
+       [
+        "Investigation",
+        "The matter is reviewed by a senior member of staff not previously involved",
+        "Within 10 business days"
+       ],
+       [
+        "Initial response",
+        "We provide our findings and proposed resolution in writing",
+        "Within 15 business days"
+       ],
+       [
+        "Final response",
+        "If further investigation is needed, we keep you updated and resolve within",
+        "30 business days"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "4-escalation",
+    "title": "4. Escalation",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "If you are not satisfied with our final response, you may escalate the matter to:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Abu Dhabi Real Estate Centre (ADREC)</strong> — the regulator for real estate brokerage in Abu Dhabi.",
+       "<strong>Department of Municipalities and Transport (DMT)</strong> — for licensing and conduct issues.",
+       "<strong>Abu Dhabi Judicial Department</strong> — for civil disputes."
+      ]
+     },
+     {
+      "t": "p",
+      "h": "We will provide reasonable assistance in directing you to the appropriate body."
+     }
+    ]
+   },
+   {
+    "id": "5-confidentiality",
+    "title": "5. Confidentiality",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "All complaints are handled confidentially. Information shared with us during the complaints process is used solely to investigate and resolve the matter, in line with our <a href=\"/legal/privacy/\">Privacy Policy</a>."
+     }
+    ]
+   },
+   {
+    "id": "6-no-detriment",
+    "title": "6. No detriment",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Raising a complaint will never adversely affect the level of service you receive from Impala Real Estate. We treat every complaint as an opportunity to improve."
+     }
+    ]
+   },
+   {
+    "id": "7-anti-retaliation",
+    "title": "7. Anti-retaliation",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "We strictly prohibit any form of retaliation against complainants. Concerns about retaliation should be raised directly with the Managing Director."
+     }
+    ]
+   }
+  ]
+ },
+ "cookies": {
+  "title": "Cookie Policy",
+  "effective": "16 September 2025",
+  "intro": [
+   {
+    "t": "p",
+    "h": "This Cookie Policy explains how Impala Real Estate uses cookies and similar technologies on our website. It supplements our Privacy Policy and forms part of these terms."
+   }
+  ],
+  "sections": [
+   {
+    "id": "1-what-cookies-are",
+    "title": "1. What cookies are",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Cookies are small text files stored on your device when you visit a website. They help the site remember your preferences, recognise you on return visits, and understand how visitors use the site. Similar technologies include local storage, web beacons and pixels."
+     }
+    ]
+   },
+   {
+    "id": "2-types-of-cookies-we-use",
+    "title": "2. Types of cookies we use",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Strictly necessary cookies.</strong> Required for the website to function — e.g. remembering your selected language and currency. These cannot be disabled.",
+       "<strong>Performance and analytics cookies.</strong> Help us understand how visitors use the site (pages viewed, time on site) so we can improve it. We use Cloudflare Web Analytics, which is privacy-friendly and does not track individuals across sites.",
+       "<strong>Functional cookies.</strong> Remember choices you make to give you a more personalised experience (saved searches, favourited listings).",
+       "<strong>Marketing cookies.</strong> If you opt in, these help us measure campaign effectiveness and show you relevant property recommendations on partner sites."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "3-specific-items-we-store",
+    "title": "3. Specific items we store",
+    "blocks": [
+     {
+      "t": "table",
+      "caption": null,
+      "head": [
+       "Item",
+       "Purpose",
+       "Lifespan"
+      ],
+      "rows": [
+       [
+        "impala-currency",
+        "Saves your currency preference",
+        "Persistent"
+       ],
+       [
+        "impala-saved",
+        "Remembers the homes you saved, in this browser only",
+        "Persistent"
+       ],
+       [
+        "Cloudflare Analytics token",
+        "Anonymous traffic measurement",
+        "Session"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "4-managing-your-preferences",
+    "title": "4. Managing your preferences",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "You can control cookies through your browser settings — block, delete, or allow them on a per-site basis. Most browsers also offer a \"Do Not Track\" signal which we honour. Note that disabling strictly-necessary cookies may break parts of the site."
+     },
+     {
+      "t": "p",
+      "h": "Browser-specific instructions:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "<a href=\"https://support.google.com/chrome/answer/95647\" target=\"_blank\" rel=\"noopener\">Google Chrome</a>",
+       "<a href=\"https://support.apple.com/en-ae/guide/safari/sfri11471/mac\" target=\"_blank\" rel=\"noopener\">Apple Safari</a>",
+       "<a href=\"https://support.mozilla.org/en-US/kb/clear-cookies-and-site-data-firefox\" target=\"_blank\" rel=\"noopener\">Mozilla Firefox</a>",
+       "<a href=\"https://support.microsoft.com/en-us/windows/manage-cookies-in-microsoft-edge\" target=\"_blank\" rel=\"noopener\">Microsoft Edge</a>"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5-third-party-cookies",
+    "title": "5. Third-party cookies",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Some pages embed content from third parties (Google Maps for office locations, YouTube for video content). These services may set their own cookies, governed by their respective privacy policies."
+     }
+    ]
+   },
+   {
+    "id": "6-updates",
+    "title": "6. Updates",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "We may update this Cookie Policy as our practices change. The effective date at the top of this page reflects the most recent revision."
+     }
+    ]
+   },
+   {
+    "id": "7-contact",
+    "title": "7. Contact",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "Questions about cookies or related technologies: info@impalarealestate.ae"
+     }
+    ]
+   }
+  ]
+ },
+ "data-deletion": {
+  "title": "Data Deletion Policy",
+  "effective": "16 September 2025",
+  "intro": [
+   {
+    "t": "p",
+    "h": "At Impala Real Estate, we are committed to protecting the privacy of our clients, partners, and users. This Data Deletion Policy outlines how we manage, retain and delete personal data in compliance with applicable data protection laws in the United Arab Emirates, including UAE Federal Decree-Law No. 45 of 2021."
+   }
+  ],
+  "sections": [
+   {
+    "id": "1-purpose",
+    "title": "1. Purpose",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Ensure that personal data is not retained longer than necessary.",
+       "Define how and when personal data will be securely deleted or anonymised.",
+       "Respect user rights concerning their personal data."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2-scope",
+    "title": "2. Scope",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Personal data collected through our website, CRM systems, communication platforms and offline channels.",
+       "All employees, contractors and third-party service providers who process data on our behalf."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "3-data-retention-periods",
+    "title": "3. Data retention periods",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "We retain personal data only for as long as necessary to fulfil the purpose for which it was collected:"
+     },
+     {
+      "t": "table",
+      "caption": null,
+      "head": [
+       "Data type",
+       "Retention period"
+      ],
+      "rows": [
+       [
+        "Client contact information",
+        "5 years after last interaction"
+       ],
+       [
+        "Property transaction records",
+        "7 years (legal / accounting purposes)"
+       ],
+       [
+        "Marketing and newsletter data",
+        "Until consent is withdrawn or 24 months of inactivity"
+       ],
+       [
+        "CVs and job applications",
+        "12 months unless extended consent is obtained"
+       ],
+       [
+        "Website analytics and cookies",
+        "Per cookie lifespan (up to 24 months)"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "h": "In some cases, legal or regulatory obligations may require us to retain data for longer periods."
+     }
+    ]
+   },
+   {
+    "id": "4-user-initiated-deletion-requests",
+    "title": "4. User-initiated deletion requests",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "You have the right to request deletion of your personal data at any time. To request deletion, contact us:"
+     },
+     {
+      "t": "p",
+      "h": "📧 info@impalarealestate.ae 📞 +971 55 169 8584 📍 Office 702, Wadi Al Niyabiyah St, Al Nahyan, Abu Dhabi, United Arab Emirates"
+     },
+     {
+      "t": "p",
+      "h": "We will verify your identity and respond within 30 days. In some cases, certain data may be retained where:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Required by UAE law.",
+       "Necessary to complete an ongoing transaction.",
+       "Needed to resolve disputes or enforce agreements."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5-deletion-methods",
+    "title": "5. Deletion methods",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "<strong>Electronic data:</strong> secure erasure from servers, databases and backups.",
+       "<strong>Paper records:</strong> shredding or secure disposal.",
+       "<strong>Anonymisation:</strong> where appropriate, data is anonymised and retained for analytical or statistical purposes."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "6-exceptions-to-deletion",
+    "title": "6. Exceptions to deletion",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "To comply with legal obligations (tax, accounting, anti-money-laundering).",
+       "For the establishment, exercise or defence of legal claims.",
+       "Where necessary to protect the rights or safety of Impala Real Estate, our clients or the public."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7-policy-review",
+    "title": "7. Policy review",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "This policy is reviewed annually or whenever there are significant changes to UAE data protection laws, our internal data processing activities, or technology and security standards."
+     }
+    ]
+   },
+   {
+    "id": "8-contact",
+    "title": "8. Contact",
+    "blocks": [
+     {
+      "t": "p",
+      "h": "For questions, concerns or deletion requests, please reach out to info@impalarealestate.ae."
+     }
+    ]
+   }
+  ]
+ }
+}

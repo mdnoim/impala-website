@@ -6,7 +6,7 @@ import { fill, minutesRead } from "@/i18n/fill";
 import { AccentHeading } from "@/components/ui/AccentHeading";
 import { ArrowLink } from "@/components/ui/ArrowLink";
 import { Reveal } from "@/components/ui/Motion";
-import { mediaUrl } from "@/lib/data";
+import { mediaUrl } from "@/lib/media";
 import { date } from "@/lib/format";
 import type { Agent, Article } from "@/lib/types";
 

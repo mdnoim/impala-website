@@ -6,9 +6,9 @@ export const number = (n: number, l: Locale) =>
   new Intl.NumberFormat(l === "ar" ? "ar-AE-u-nu-latn" : "en-AE", { maximumFractionDigits: 0 }).format(n);
 
 /** AED prices are exact. USD is a guide at the dirham peg, rounded to the nearest hundred. */
-export function price(aed: number, currency: Currency, rate: number, l: Locale) {
+export function price(aed: number, currency: Currency, rate: number, l: Locale, exact = false) {
   if (currency === "USD") {
-    const v = number(Math.round(aed / rate / 100) * 100, l);
+    const v = number(exact ? aed / rate : Math.round(aed / rate / 100) * 100, l);
     return l === "ar" ? `${v} دولار` : `US$${v}`;
   }
   return l === "ar" ? `${number(aed, l)} درهم` : `AED ${number(aed, l)}`;

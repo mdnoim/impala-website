@@ -1,3 +1,4 @@
+import pages from "./ar.pages";
 import type { Dictionary } from "./en";
 
 /** Drafted for review. A native speaker should check this file before launch. */
@@ -34,7 +35,7 @@ const ar: Dictionary = {
   },
   types: {
     apartment: "شقة", villa: "فيلا", townhouse: "تاون هاوس", penthouse: "بنتهاوس",
-    duplex: "دوبلكس", office: "مكتب", retail: "وحدة تجارية",
+    duplex: "دوبلكس", mansion: "قصر", office: "مكتب", retail: "وحدة تجارية",
   },
   places: {
     "Saadiyat Island": "جزيرة السعديات", "Yas Island": "جزيرة ياس", "Al Reem Island": "جزيرة الريم",
@@ -45,7 +46,12 @@ const ar: Dictionary = {
     "Al Wasl": "الوصل", "Business Bay": "الخليج التجاري", "Dubai Internet City": "مدينة دبي للإنترنت",
     "Dubai Islands": "جزر دبي", "Dubai South": "دبي الجنوب", "Majan": "مجان", "Mina Al Arab": "ميناء العرب",
     "Saih Shuaib": "سيح شعيب", "World of Islands": "جزر العالم",
-    "Abu Dhabi": "أبوظبي", "Dubai": "دبي", "Ras Al Khaimah": "رأس الخيمة",
+    "Al Jurf": "الجرف", "Ghantoot": "غنتوت", "Al Barsha": "البرشاء", "Al Sufouh": "الصفوح", "Arjan": "أرجان", "City Walk": "سيتي ووك", "City of Arabia": "مدينة العرب",
+    "Damac Lagoons": "داماك لاجونز", "Downtown Dubai": "وسط مدينة دبي", "Dubai Creek": "خور دبي", "Dubai Creek Harbour": "مرسى خور دبي", "Dubai Hills": "دبي هيلز",
+    "Dubai International City": "المدينة العالمية", "Dubai Marina": "دبي مارينا", "Dubai Motor City": "مدينة دبي للسيارات", "JLT (Jumeirah Lake Towers)": "أبراج بحيرات جميرا",
+    "JVC (Jumeirah Village Circle)": "قرية جميرا الدائرية", "Jebel Ali Freezone Extension": "امتداد المنطقة الحرة بجبل علي", "Jumeirah Second": "جميرا الثانية",
+    "Muwaileh Commercial": "مويلح التجارية", "Palm Jumeirah": "نخلة جميرا", "Port De La Mer": "بورت دو لا مير", "Safa Park": "حديقة الصفا", "Wadi Al Safa 3": "وادي الصفا 3",
+    "Abu Dhabi": "أبوظبي", "Dubai": "دبي", "Ras Al Khaimah": "رأس الخيمة", "Sharjah": "الشارقة",
   },
   listing: {
     title: "{type} · {beds} غرف نوم", studio: "{type} استوديو",
@@ -122,11 +128,7 @@ const ar: Dictionary = {
     privacy: "الخصوصية", terms: "الشروط", cookies: "ملفات تعريف الارتباط", complaints: "الشكاوى",
     licence: "الرخصة التجارية {a}. رخصة الوساطة (CPL) {b}.",
   },
-  soon: {
-    title: "هذه الصفحة هي التالية",
-    text: "الصفحة الرئيسية جاهزة للمراجعة. ستُبنى هذه الصفحة في الخطوة القادمة.",
-    back: "العودة إلى الصفحة الرئيسية",
-  },
+  ...pages,
 };
 
 export default ar;

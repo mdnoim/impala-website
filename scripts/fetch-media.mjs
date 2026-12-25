@@ -13,7 +13,7 @@ const json = async (f) => JSON.parse(await readFile(new URL(`src/data/${f}.json`
 const [home, listings, projects, agents, areas] = await Promise.all(["home", "listings", "projects", "agents", "areas"].map(json));
 
 const paths = new Set([
-  home.hero.image, home.why.image, home.insightsImage, home.dubaiImage,
+  home.hero.image, home.why.image, home.insightsImage, home.dubaiImage, home.prime.image, home.commercial.image,
   ...home.listings.map((id) => listings.find((l) => l.id === id).images[0]),
   ...home.projects.map((s) => projects.find((p) => p.slug === s).image),
   ...agents.map((a) => a.photo).filter(Boolean),

@@ -1,3 +1,5 @@
+import pages from "./en.pages";
+
 /** A heading split so the middle part can be set in the brand’s italic serif. */
 export type Accent = [before: string, accent: string, after: string];
 
@@ -34,9 +36,9 @@ const en = {
   },
   types: {
     apartment: "apartment", villa: "villa", townhouse: "townhouse", penthouse: "penthouse",
-    duplex: "duplex", office: "office", retail: "retail unit",
+    duplex: "duplex", mansion: "mansion", office: "office", retail: "retail unit",
   } as Record<string, string>,
-  places: {} as Record<string, string>,
+  places: { "JVC (Jumeirah Village Circle)": "Jumeirah Village Circle", "JLT (Jumeirah Lake Towers)": "Jumeirah Lake Towers", "Port De La Mer": "Port de La Mer" } as Record<string, string>,
   listing: {
     title: "{beds}-bed {type}", studio: "Studio {type}",
     sale: "For sale", rent: "For rent", offPlan: "Off-plan",
@@ -112,11 +114,7 @@ const en = {
     privacy: "Privacy", terms: "Terms", cookies: "Cookies", complaints: "Complaints",
     licence: "Trade licence {a}. Broker licence (CPL) {b}.",
   },
-  soon: {
-    title: "This page is next",
-    text: "The homepage is ready for review. This page will be built in the next step.",
-    back: "Back to the homepage",
-  },
+  ...pages,
 };
 
 export type Dictionary = typeof en;

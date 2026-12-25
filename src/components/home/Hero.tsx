@@ -3,7 +3,8 @@ import type { Dictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
 import { fill } from "@/i18n/fill";
 import { AccentHeading } from "@/components/ui/AccentHeading";
-import { mediaUrl, type SearchRow } from "@/lib/data";
+import type { SearchRow } from "@/lib/data";
+import { mediaUrl } from "@/lib/media";
 import { SearchBar } from "./SearchBar";
 
 export function Hero({ image, credit, rows, locale, t }: { image: string; credit: string; rows: SearchRow[]; locale: Locale; t: Dictionary }) {

@@ -5,7 +5,7 @@ export function AccentHeading({ text: [before, accent, after], as: Tag = "h2", c
   return (
     <Tag className={`display ${Tag === "h2" ? "h-section" : ""} ${className}`}>
       {before} <em>{accent}</em>
-      {/^[.,]/.test(after) ? after : ` ${after}`}
+      {/^[.,?؟]/.test(after) ? after : ` ${after}`}
     </Tag>
   );
 }
