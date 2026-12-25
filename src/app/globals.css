@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colours, taken from impalarealestate.com */
+  --color-paper: #fdfaf3;
+  --color-cream: #f8f1e0;
+  --color-sand: #f3ead7;
+  --color-line: #e7dcc4;
+  --color-ink: #18181b;
+  --color-muted: #6b6b70;
+  --color-clay: #d4582a;
+  --color-palm: #14564a;
+  --color-gold: #c89436;
+  --color-rose: #e8c5a8;
+  /* Added: the brand clay is 3.9:1 on paper, too light for small text. This is 5.1:1. */
+  --color-clay-deep: #b8461d;
+  --color-palm-deep: #0f4339;
+
+  --font-sans: var(--font-inter), var(--font-plex-arabic), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), var(--font-markazi), ui-serif, Georgia, serif;
+
+  --radius-card: 1.375rem;
+  --radius-panel: 1.75rem;
+
+  --shadow-card: 0 1px 2px rgb(64 44 16 / 0.04), 0 10px 30px -14px rgb(64 44 16 / 0.16);
+  --shadow-lift: 0 2px 4px rgb(64 44 16 / 0.05), 0 24px 50px -20px rgb(64 44 16 / 0.28);
+
+  --ease-out-soft: cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  /* Tailwind resets buttons to the default arrow; a hand reads better on a site this clickable. */
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-clay-deep);
+    outline-offset: 3px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-paper);
+  }
+  ::selection {
+    background: var(--color-rose);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    ::before,
+    ::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility shell {
+  width: 100%;
+  max-width: 84rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 340;
+  letter-spacing: -0.022em;
+  line-height: 1.04;
+  text-wrap: balance;
+  font-variation-settings: "opsz" 144;
+
+  & em {
+    font-style: italic;
+    font-weight: 320;
+  }
+  /* Arabic has no italic, so the accent word is carried by colour instead. */
+  :lang(ar) & {
+    font-family: var(--font-markazi), var(--font-inter), serif;
+    letter-spacing: 0;
+    line-height: 1.1;
+    font-weight: 500;
+  }
+  :lang(ar) & em {
+    font-style: normal;
+    font-weight: 500;
+    color: var(--accent, var(--color-clay-deep));
+  }
+}
+
+/* The display cut of Fraunces is too fine below about 2.5rem; this uses its text cut. */
+@utility display-sm {
+  font-variation-settings: "opsz" 30;
+  font-weight: 380;
+  letter-spacing: -0.012em;
+}
+
+@utility h-section {
+  font-size: clamp(2.35rem, 1.5rem + 3.1vw, 4.1rem);
+  :lang(ar) & {
+    font-size: clamp(2.6rem, 1.8rem + 3.2vw, 4.5rem);
+  }
+}
+
+@utility price {
+  font-family: var(--font-display);
+  font-weight: 420;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: -0.012em;
+  :lang(ar) & {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+}
+
+/* Arrows and carets point the reading direction. */
+@utility flip-rtl {
+  [dir="rtl"] & {
+    transform: scaleX(-1);
+  }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

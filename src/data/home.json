@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "image": "/r2/offplan/ramhan-marina-the-harbour/cover-2026-11-marina.webp",
+    "credit": "The Harbour at Ramhan Marina",
+    "slug": "ramhan-marina-the-harbour"
+  },
+  "why": {
+    "image": "/r2/offplan/marsa-al-saadiyat/cover.jpg",
+    "credit": "Talay, Marsa Al Saadiyat"
+  },
+  "insightsImage": "/r2/offplan/bab-al-qasr-residence-77/cover-2026-09-aerial.webp",
+  "listings": [
+    "16928746",
+    "16867866",
+    "16943966",
+    "11994453",
+    "11191813",
+    "16902490"
+  ],
+  "projects": [
+    "sei-saadiyat",
+    "manchester-city-yas-residences-by-ohana-phase-2",
+    "hudayriyat-golf-estates",
+    "address-branded-residences",
+    "bristol-hotel-residences-at-ramhan-island",
+    "jw-marriott-residences-yas-island",
+    "soma-residences",
+    "magnolia"
+  ],
+  "insights": [
+    "golden-visa-uae-property",
+    "freehold-foreign-ownership-uae",
+    "off-plan-payment-plans-uae",
+    "total-cost-buying-off-plan-uae",
+    "title-deed-dubai-abu-dhabi"
+  ],
+  "dubaiImage": "/r2/offplan/amali-residences-at-business-bay/cover.webp"
+}

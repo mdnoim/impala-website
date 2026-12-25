@@ -1,0 +1,949 @@
+[
+  {
+    "slug": "seed-residences",
+    "name": "Seed Residences",
+    "developer": "Modon Properties",
+    "area": "AlMarkaz ADGM",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "start_of_sales",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 2100000,
+    "bedsMin": 1,
+    "bedsMax": 3,
+    "handover": "Q1 2031",
+    "paymentPlan": [
+      5,
+      35,
+      60
+    ],
+    "unitsAvailable": null,
+    "image": "/r2/offplan/seed-residences/cover-2026-12-crown.webp"
+  },
+  {
+    "slug": "equinox-residences-abu-dhabi",
+    "name": "Equinox Residences Abu Dhabi",
+    "developer": "Modon Properties",
+    "area": "AlMarkaz ADGM",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "eoi",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 3100000,
+    "bedsMin": 1,
+    "bedsMax": 2,
+    "handover": "Q3 2030",
+    "paymentPlan": [
+      5,
+      35,
+      60
+    ],
+    "unitsAvailable": null,
+    "image": "/r2/offplan/equinox-residences-abu-dhabi/cover-2026-12-entrance.webp"
+  },
+  {
+    "slug": "luna-residence",
+    "name": "Luna Residence",
+    "developer": "Mascorp Developments",
+    "area": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "eoi",
+    "types": [
+      "apartments",
+      "townhouse"
+    ],
+    "priceFrom": 700000,
+    "bedsMin": 0,
+    "bedsMax": 3,
+    "handover": "Q4 2029",
+    "paymentPlan": [
+      10,
+      30,
+      60
+    ],
+    "unitsAvailable": null,
+    "image": "/r2/offplan/luna-residence/cover-2026-12-towers.webp"
+  },
+  {
+    "slug": "ramhan-marina-the-harbour",
+    "name": "The Harbour at Ramhan Marina",
+    "developer": "Eagle Hills",
+    "area": "Ramhan Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "eoi",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 2698888,
+    "bedsMin": 1,
+    "bedsMax": 3,
+    "handover": "Q4 2028",
+    "paymentPlan": [
+      10,
+      40,
+      50
+    ],
+    "unitsAvailable": null,
+    "image": "/r2/offplan/ramhan-marina-the-harbour/cover-2026-11-marina.webp"
+  },
+  {
+    "slug": "bab-al-qasr-residence-77",
+    "name": "Bab Al Qasr Beach Resort Residence 77",
+    "developer": "Burtville Developments",
+    "area": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments",
+      "duplex",
+      "penthouse"
+    ],
+    "priceFrom": 2200000,
+    "bedsMin": 1,
+    "bedsMax": 5,
+    "handover": "Q4 2031",
+    "paymentPlan": [
+      10,
+      40,
+      50
+    ],
+    "unitsAvailable": null,
+    "image": "/r2/offplan/bab-al-qasr-residence-77/cover-2026-09-aerial.webp"
+  },
+  {
+    "slug": "the-canopies-sanctuary",
+    "name": "The Canopies Sanctuary",
+    "developer": "Aldar",
+    "area": "Yas Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "eoi",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 1660000,
+    "bedsMin": 0,
+    "bedsMax": 3,
+    "handover": "Q1 2031",
+    "paymentPlan": [
+      55,
+      45
+    ],
+    "unitsAvailable": null,
+    "image": "/r2/offplan/the-canopies-sanctuary/cover-2026-11-aerial.webp"
+  },
+  {
+    "slug": "manchester-city-yas-residences-by-ohana-phase-2",
+    "name": "Manchester City Yas Residences by Ohana – Phase 2",
+    "developer": "Ohana Developments",
+    "area": "Yas Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "eoi",
+    "types": [
+      "duplex",
+      "townhouse",
+      "villa"
+    ],
+    "priceFrom": 3590000,
+    "bedsMin": 2,
+    "bedsMax": 5,
+    "handover": "Q2 2030",
+    "paymentPlan": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      65
+    ],
+    "unitsAvailable": null,
+    "image": "/r2/offplan/manchester-city-yas-residences-by-ohana-phase-2/cover-2026-10-duplex-front.webp"
+  },
+  {
+    "slug": "bashayer",
+    "name": "Bashayer",
+    "developer": "Modon Properties",
+    "area": "Hudayriyat Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "apartments",
+      "duplex"
+    ],
+    "priceFrom": 3211000,
+    "bedsMin": 2,
+    "bedsMax": 4,
+    "handover": "Q4 2029",
+    "paymentPlan": [
+      10,
+      40,
+      50
+    ],
+    "unitsAvailable": 4,
+    "image": "/r2/offplan/bashayer/cover.webp"
+  },
+  {
+    "slug": "nawayef-west-by-modon-properties",
+    "name": "Nawayef West by Modon Properties",
+    "developer": "Modon Properties",
+    "area": "Hudayriyat Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "villa"
+    ],
+    "priceFrom": 39700000,
+    "bedsMin": 7,
+    "bedsMax": 7,
+    "handover": "SEP 2027",
+    "paymentPlan": [
+      10,
+      30,
+      60
+    ],
+    "unitsAvailable": 1,
+    "image": "/r2/offplan/nawayef-west-by-modon-properties/cover.jpg"
+  },
+  {
+    "slug": "al-naseem-villas-by-modon-properties",
+    "name": "Al Naseem Villas by Modon Properties",
+    "developer": "Modon Properties",
+    "area": "Hudayriyat Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [],
+    "priceFrom": 9260009,
+    "bedsMin": 4,
+    "bedsMax": 6,
+    "handover": "MAR 2028",
+    "paymentPlan": [
+      10,
+      10,
+      10,
+      10,
+      60
+    ],
+    "unitsAvailable": 2,
+    "image": "/r2/offplan/al-naseem-villas-by-modon-properties/cover.png"
+  },
+  {
+    "slug": "hudayriyat-golf-estates",
+    "name": "Hudayriyat Golf Estates",
+    "developer": "Modon Properties",
+    "area": "Hudayriyat Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "villa"
+    ],
+    "priceFrom": 26633000,
+    "bedsMin": 6,
+    "bedsMax": 6,
+    "handover": "Q2 2030",
+    "paymentPlan": [
+      5,
+      35,
+      60
+    ],
+    "unitsAvailable": 3,
+    "image": "/r2/offplan/hudayriyat-golf-estates/cover.webp"
+  },
+  {
+    "slug": "muheira-maysan",
+    "name": "Muheira Maysan",
+    "developer": "Modon Properties",
+    "area": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 2617593,
+    "bedsMin": 2,
+    "bedsMax": 3,
+    "handover": "Q4 2028",
+    "paymentPlan": [
+      5,
+      45,
+      50
+    ],
+    "unitsAvailable": 9,
+    "image": "/r2/offplan/muheira-maysan/cover.jpg"
+  },
+  {
+    "slug": "nawayef-mansions-by-modon-properties",
+    "name": "Nawayef Mansions by Modon Properties",
+    "developer": "Modon Properties",
+    "area": "Hudayriyat Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "villa"
+    ],
+    "priceFrom": 63846000,
+    "bedsMin": 7,
+    "bedsMax": 7,
+    "handover": "SEP 2027",
+    "paymentPlan": [
+      10,
+      30,
+      60
+    ],
+    "unitsAvailable": 1,
+    "image": "/r2/offplan/nawayef-mansions-by-modon-properties/cover.jpg"
+  },
+  {
+    "slug": "christian-a-rockefeller-business-tower",
+    "name": "Christian A. Rockefeller Business Tower",
+    "developer": "LMD",
+    "area": "Business Bay",
+    "emirate": "Dubai",
+    "country": "AE",
+    "status": "announced",
+    "types": [
+      "office"
+    ],
+    "priceFrom": 4264000,
+    "bedsMin": null,
+    "bedsMax": null,
+    "handover": "Q2 2031",
+    "paymentPlan": [
+      10,
+      40,
+      50
+    ],
+    "unitsAvailable": null,
+    "image": "/r2/offplan/christian-a-rockefeller-business-tower/cover.webp"
+  },
+  {
+    "slug": "purvanchal-mansions",
+    "name": "Purvanchal Mansions",
+    "developer": "Purvanchal Development",
+    "area": "Saih Shuaib",
+    "emirate": "Dubai",
+    "country": "AE",
+    "status": "announced",
+    "types": [
+      "villa"
+    ],
+    "priceFrom": 18000000,
+    "bedsMin": 9,
+    "bedsMax": 9,
+    "handover": null,
+    "paymentPlan": [
+      20,
+      80
+    ],
+    "unitsAvailable": null,
+    "image": "/r2/offplan/purvanchal-mansions/cover.webp"
+  },
+  {
+    "slug": "samana-collecta",
+    "name": "Maserati Island by Samana Collecta",
+    "developer": "Samana Collecta",
+    "area": "World of Islands",
+    "emirate": "Dubai",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments",
+      "villa"
+    ],
+    "priceFrom": 1500000,
+    "bedsMin": 0,
+    "bedsMax": 4,
+    "handover": "Q1 2031",
+    "paymentPlan": [
+      5,
+      63,
+      32
+    ],
+    "unitsAvailable": 6,
+    "image": "/r2/offplan/samana-collecta/cover.webp"
+  },
+  {
+    "slug": "amali-residences-at-business-bay",
+    "name": "Amali Residences at Business Bay",
+    "developer": "Amali Properties",
+    "area": "Al Wasl",
+    "emirate": "Dubai",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments",
+      "duplex",
+      "penthouse"
+    ],
+    "priceFrom": 17200000,
+    "bedsMin": 2,
+    "bedsMax": 6,
+    "handover": "Q4 2030",
+    "paymentPlan": [
+      5,
+      55,
+      40
+    ],
+    "unitsAvailable": 6,
+    "image": "/r2/offplan/amali-residences-at-business-bay/cover.webp"
+  },
+  {
+    "slug": "soma-residences",
+    "name": "Soma Residences",
+    "developer": "Origami Development",
+    "area": "Dubai Islands",
+    "emirate": "Dubai",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments",
+      "duplex"
+    ],
+    "priceFrom": 1670000,
+    "bedsMin": 1,
+    "bedsMax": 3,
+    "handover": "Q4 2028",
+    "paymentPlan": [
+      20,
+      30,
+      50
+    ],
+    "unitsAvailable": 5,
+    "image": "/r2/offplan/soma-residences/cover.webp"
+  },
+  {
+    "slug": "zenith-d1",
+    "name": "Zenith D1",
+    "developer": "Zenith Group",
+    "area": "Dubai South",
+    "emirate": "Dubai",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 829200,
+    "bedsMin": 0,
+    "bedsMax": 2,
+    "handover": "Q3 2028",
+    "paymentPlan": [
+      20,
+      70,
+      10
+    ],
+    "unitsAvailable": 38,
+    "image": "/r2/offplan/zenith-d1/cover.webp"
+  },
+  {
+    "slug": "vista-hub",
+    "name": "Vista Hub",
+    "developer": "Prestige One Developments",
+    "area": "Majan",
+    "emirate": "Dubai",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "office",
+      "retail"
+    ],
+    "priceFrom": 2500000,
+    "bedsMin": null,
+    "bedsMax": null,
+    "handover": "Q4 2028",
+    "paymentPlan": [
+      10,
+      30,
+      60
+    ],
+    "unitsAvailable": 4,
+    "image": "/r2/offplan/vista-hub/cover.webp"
+  },
+  {
+    "slug": "vienna-house-residences-by-wyndham",
+    "name": "Vienna House Residences by Wyndham",
+    "developer": "Sugee Group",
+    "area": "Al Marjan Island",
+    "emirate": "Ras Al Khaimah",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments",
+      "penthouse"
+    ],
+    "priceFrom": 1200000,
+    "bedsMin": 0,
+    "bedsMax": 3,
+    "handover": "Q4 2028",
+    "paymentPlan": [
+      10,
+      20,
+      70
+    ],
+    "unitsAvailable": 5,
+    "image": "/r2/offplan/vienna-house-residences-by-wyndham/cover.webp"
+  },
+  {
+    "slug": "wyndham-residences-al-marjan-island",
+    "name": "Wyndham Residences Al Marjan Island",
+    "developer": "Divine One Group",
+    "area": "Al Marjan Island",
+    "emirate": "Ras Al Khaimah",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 1165000,
+    "bedsMin": 0,
+    "bedsMax": 1,
+    "handover": "Q1 2029",
+    "paymentPlan": [
+      20,
+      30,
+      50
+    ],
+    "unitsAvailable": 2,
+    "image": "/r2/offplan/wyndham-residences-al-marjan-island/cover.webp"
+  },
+  {
+    "slug": "magnolia",
+    "name": "Magnolia",
+    "developer": "Palladium Prime Real Estate Development",
+    "area": "Dubai Internet City",
+    "emirate": "Dubai",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 1200000,
+    "bedsMin": 0,
+    "bedsMax": 2,
+    "handover": "Q3 2028",
+    "paymentPlan": [
+      10,
+      50,
+      40
+    ],
+    "unitsAvailable": 3,
+    "image": "/r2/offplan/magnolia/cover.webp"
+  },
+  {
+    "slug": "coralis-residences",
+    "name": "Coralis Residences",
+    "developer": "Palladium Prime Real Estate Development",
+    "area": "",
+    "emirate": "Dubai",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments",
+      "duplex"
+    ],
+    "priceFrom": 1950000,
+    "bedsMin": 1,
+    "bedsMax": 5,
+    "handover": "Q2 2028",
+    "paymentPlan": [
+      10,
+      50,
+      40
+    ],
+    "unitsAvailable": 5,
+    "image": "/r2/offplan/coralis-residences/cover.webp"
+  },
+  {
+    "slug": "al-haseen-residences-6",
+    "name": "Al Haseen Residences 6",
+    "developer": "Dugasta",
+    "area": "",
+    "emirate": "Dubai",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments",
+      "retail"
+    ],
+    "priceFrom": 775523,
+    "bedsMin": 0,
+    "bedsMax": 2,
+    "handover": "Q4 2027",
+    "paymentPlan": [
+      10,
+      30,
+      60
+    ],
+    "unitsAvailable": 166,
+    "image": "/r2/offplan/al-haseen-residences-6/cover.webp"
+  },
+  {
+    "slug": "mira-villas-by-bentley-home-at-mira-coral-bay",
+    "name": "Mira Villas by Bentley Home at Mira Coral Bay",
+    "developer": "Mira Developments",
+    "area": "",
+    "emirate": "Ras Al Khaimah",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "villa"
+    ],
+    "priceFrom": 16500000,
+    "bedsMin": 5,
+    "bedsMax": 6,
+    "handover": null,
+    "paymentPlan": [
+      10,
+      35,
+      5,
+      50
+    ],
+    "unitsAvailable": 2,
+    "image": "/r2/offplan/mira-villas-by-bentley-home-at-mira-coral-bay/cover.webp"
+  },
+  {
+    "slug": "bayside-villas",
+    "name": "Bayside Villas",
+    "developer": "RAK Properties",
+    "area": "Mina Al Arab",
+    "emirate": "Ras Al Khaimah",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "villa"
+    ],
+    "priceFrom": 13400000,
+    "bedsMin": 3,
+    "bedsMax": 3,
+    "handover": "Q3 2029",
+    "paymentPlan": [
+      10,
+      30,
+      60
+    ],
+    "unitsAvailable": 1,
+    "image": "/r2/offplan/bayside-villas/cover.webp"
+  },
+  {
+    "slug": "address-branded-residences",
+    "name": "Address Residences Al Maryah Island",
+    "developer": "ALAIN",
+    "area": "Al Maryah Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 3700000,
+    "bedsMin": 1,
+    "bedsMax": 4,
+    "handover": "Q2 2030",
+    "paymentPlan": [
+      5,
+      30,
+      65
+    ],
+    "unitsAvailable": 4,
+    "image": "/r2/offplan/address-branded-residences/cover.webp"
+  },
+  {
+    "slug": "jw-marriott-residences-yas-island",
+    "name": "JW Marriott Residences Yas Island",
+    "developer": "Taraf Holding",
+    "area": "Yas Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments",
+      "duplex"
+    ],
+    "priceFrom": 3300000,
+    "bedsMin": 1,
+    "bedsMax": 4,
+    "handover": "Q2 2030",
+    "paymentPlan": [
+      5,
+      45,
+      50
+    ],
+    "unitsAvailable": 4,
+    "image": "/r2/offplan/jw-marriott-residences-yas-island/cover.webp"
+  },
+  {
+    "slug": "radiant-legacy",
+    "name": "Radiant Legacy",
+    "developer": "Radiant Real Estate",
+    "area": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "office"
+    ],
+    "priceFrom": 32000000,
+    "bedsMin": null,
+    "bedsMax": null,
+    "handover": "Q1 2030",
+    "paymentPlan": [
+      5,
+      40,
+      55
+    ],
+    "unitsAvailable": 1,
+    "image": "/r2/offplan/radiant-legacy/cover.webp"
+  },
+  {
+    "slug": "green-source",
+    "name": "Green Source",
+    "developer": "Advanced Properties",
+    "area": "Masdar City",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "presale",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 933000,
+    "bedsMin": 0,
+    "bedsMax": 3,
+    "handover": "Q2 2029",
+    "paymentPlan": [
+      10,
+      50,
+      40
+    ],
+    "unitsAvailable": 13,
+    "image": "/r2/offplan/green-source/cover.webp"
+  },
+  {
+    "slug": "marsa-view",
+    "name": "Marsa View",
+    "developer": "IMKAN Properties",
+    "area": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "start_of_sales",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 1749777,
+    "bedsMin": 1,
+    "bedsMax": 4,
+    "handover": "Q1 2030",
+    "paymentPlan": [
+      10,
+      30,
+      60
+    ],
+    "unitsAvailable": 95,
+    "image": "/r2/offplan/marsa-view/cover.webp"
+  },
+  {
+    "slug": "marsa-al-saadiyat",
+    "name": "Talay & Talay Beach at Marsa Al Saadiyat",
+    "developer": "Aldar",
+    "area": "Saadiyat Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "start_of_sales",
+    "types": [
+      "villa"
+    ],
+    "priceFrom": 13500000,
+    "bedsMin": 4,
+    "bedsMax": 6,
+    "handover": "Q4 2029",
+    "paymentPlan": [
+      5,
+      5,
+      5,
+      5,
+      10,
+      10,
+      10,
+      50
+    ],
+    "unitsAvailable": 57,
+    "image": "/r2/offplan/marsa-al-saadiyat/cover.jpg"
+  },
+  {
+    "slug": "manchester-city-yas-residences-by-ohana",
+    "name": "Manchester City Yas Residences by Ohana – Phase 1",
+    "developer": "Ohana Developments",
+    "area": "Yas Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "apartments",
+      "townhouse"
+    ],
+    "priceFrom": 3150000,
+    "bedsMin": 2,
+    "bedsMax": 4,
+    "handover": "Q4 2029",
+    "paymentPlan": [
+      5,
+      30,
+      65
+    ],
+    "unitsAvailable": 14,
+    "image": "/r2/offplan/manchester-city-yas-residences-by-ohana/cover.webp"
+  },
+  {
+    "slug": "sei-saadiyat",
+    "name": "Sei Saadiyat",
+    "developer": "Aldar",
+    "area": "Saadiyat Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 2915163,
+    "bedsMin": 1,
+    "bedsMax": 3.5,
+    "handover": "Q2 2031",
+    "paymentPlan": [
+      5,
+      45,
+      50
+    ],
+    "unitsAvailable": 101,
+    "image": "/r2/offplan/sei-saadiyat/cover.webp"
+  },
+  {
+    "slug": "radiant-terrace",
+    "name": "Radiant Terrace",
+    "developer": "Radiant Real Estate",
+    "area": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "apartments",
+      "duplex"
+    ],
+    "priceFrom": 1502000,
+    "bedsMin": 1,
+    "bedsMax": 4.5,
+    "handover": "Q3 2029",
+    "paymentPlan": [
+      5,
+      45,
+      50
+    ],
+    "unitsAvailable": 79,
+    "image": "/r2/offplan/radiant-terrace/cover.webp"
+  },
+  {
+    "slug": "the-artery-residence",
+    "name": "The Artery Residences",
+    "developer": "IMKAN Properties",
+    "area": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "apartments",
+      "duplex"
+    ],
+    "priceFrom": 1913777,
+    "bedsMin": 1,
+    "bedsMax": 4,
+    "handover": "Q4 2029",
+    "paymentPlan": [
+      10,
+      30,
+      60
+    ],
+    "unitsAvailable": 22,
+    "image": "/r2/offplan/the-artery-residence/cover.webp"
+  },
+  {
+    "slug": "fay-valley",
+    "name": "Fay Valley",
+    "developer": "Taraf Holding",
+    "area": "Masdar City",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "villa"
+    ],
+    "priceFrom": 6531000,
+    "bedsMin": 5,
+    "bedsMax": 6,
+    "handover": "Q2 2030",
+    "paymentPlan": [
+      10,
+      40,
+      50
+    ],
+    "unitsAvailable": 12,
+    "image": "/r2/offplan/fay-valley/cover.webp"
+  },
+  {
+    "slug": "bab-al-qasr-sea-view-residence-51",
+    "name": "Bab Al Qasr Sea View Residence 51",
+    "developer": "Burtville Developments",
+    "area": "Al Raha Beach",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "apartments",
+      "duplex"
+    ],
+    "priceFrom": 4680000,
+    "bedsMin": 3,
+    "bedsMax": 5,
+    "handover": "Q4 2029",
+    "paymentPlan": [
+      10,
+      90
+    ],
+    "unitsAvailable": 38,
+    "image": "/r2/offplan/bab-al-qasr-sea-view-residence-51/cover.webp"
+  },
+  {
+    "slug": "bristol-hotel-residences-at-ramhan-island",
+    "name": "Bristol Hotel & Residences at Ramhan Island",
+    "developer": "Eagle Hills",
+    "area": "Ramhan Island",
+    "emirate": "Abu Dhabi",
+    "country": "AE",
+    "status": "on_sale",
+    "types": [
+      "apartments"
+    ],
+    "priceFrom": 3424888,
+    "bedsMin": 1,
+    "bedsMax": 3,
+    "handover": "Q4 2028",
+    "paymentPlan": [
+      5,
+      45,
+      50
+    ],
+    "unitsAvailable": 5,
+    "image": "/r2/offplan/bristol-hotel-residences-at-ramhan-island/cover.webp"
+  }
+]

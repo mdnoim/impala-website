@@ -1,0 +1,25 @@
+{
+  "name": "Impala Real Estate",
+  "legalName": "IMPALA REAL ESTATE - L.L.C - O.P.C",
+  "url": "https://impalarealestate.com",
+  "phone": "+971551698584",
+  "phoneDisplay": "+971 55 169 8584",
+  "landline": "+97124478017",
+  "landlineDisplay": "+971 2 447 8017",
+  "whatsapp": "971551698584",
+  "email": "info@impalarealestate.ae",
+  "address": { "en": "Office 702, Wadi Al Niyabiyah St, Al Nahyan, Abu Dhabi", "ar": "مكتب 702، شارع وادي النيابية، آل نهيان، أبوظبي" },
+  "geo": { "lat": 24.4650861, "lng": 54.3854109 },
+  "map": "https://maps.app.goo.gl/EDevvV3ZwFoMNP2L7",
+  "tradeLicence": "CN-2820895",
+  "brokerLicence": "202402172108",
+  "languages": ["en", "ar", "hi", "kn", "ml", "pa", "ta", "ur"],
+  "social": {
+    "instagram": "https://www.instagram.com/impalarealestate/",
+    "facebook": "https://www.facebook.com/p/Impala-Real-Estate-Abu-Dhabi-100091553574119/",
+    "linkedin": "https://www.linkedin.com/company/impala-real-estate-uae/",
+    "bayut": "https://www.bayut.com/companies/impala-real-estate-9434/",
+    "propertyfinder": "https://www.propertyfinder.ae/en/broker/impala-real-estate-llc-6780"
+  },
+  "usdRate": 3.6725
+}
