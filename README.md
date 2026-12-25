@@ -2,8 +2,9 @@
 
 Next.js (App Router), TypeScript, Tailwind CSS 4 and Motion (the current name of Framer Motion).
 
-**Status:** every page is built, in English (`/`) and Arabic (`/ar/`). Still to come: the AI property
-finder, the sitemap and the import of the remaining project pages.
+**Status:** every page is built, in English (`/`) and Arabic (`/ar/`). The AI property
+finder works in demo mode until an API key is added. Still to come: the sitemap and the import of the
+remaining project pages.
 
 ## Run it
 
@@ -30,9 +31,32 @@ fonts from Google Fonts, so it needs an internet connection.
 | `src/data/{agents,areas,services,insights,site}.json` | Team, areas, services, articles, contact details |
 | `src/i18n/{en,ar}.ts`, `{en,ar}.pages.ts` | All interface text. **The Arabic needs a native speaker's check.** |
 | `src/lib/data.ts` | The only file that knows where content comes from |
+| `src/lib/finder/`, `src/components/chat/` | The property finder: search, replies and the chat panel |
 | `src/lib/mortgage.ts` | Mortgage rates, fees and lending limits. **Check these every month.** |
 | `src/app/[locale]/` | One folder for each page |
 | `src/app/globals.css` | Brand colours, fonts and type styles |
+
+## Ask Impala AI
+
+The chat sends each message to `src/app/api/chat/route.ts`, which searches the same data as the rest of the
+site. Every home shown comes from that data, never from the model's own words.
+
+| File in `src/lib/finder/` | What it does |
+|---|---|
+| `search.ts` | Finds homes and projects, and the closest ones when nothing matches |
+| `claude.ts` | The full assistant: its instructions and the tools it may use |
+| `basic.ts`, `read.ts` | Demo mode: a keyword search in English and Arabic |
+
+**Switch it on.** Copy `.env.example` to `.env.local` and add your key as `ANTHROPIC_API_KEY`. For the
+published site, add the same name under Settings > Environment Variables in Vercel, then redeploy. The key is
+only read on the server. Never put it in a file that is committed.
+
+Without a key the chat runs in demo mode and says so. If the API can't be reached, it uses the same keyword search.
+
+**Before launch**, set a monthly spend limit in the Claude Console and add a rate-limit rule for `/api/chat`
+in Vercel's Firewall. The limit in the code (30 messages in 10 minutes for each visitor) is counted
+separately on each server, so it only slows misuse down. The privacy policy should also say that chat
+messages are sent to Anthropic, which provides the AI.
 
 ## Updating content
 

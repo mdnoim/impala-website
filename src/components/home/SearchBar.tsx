@@ -38,7 +38,7 @@ function Field({ label, value, onChange, children }: { label: string; value: str
   );
 }
 
-export function SearchBar({ rows, locale, t }: { rows: SearchRow[]; locale: Locale; t: Labels }) {
+export function SearchBar({ ask, rows, locale, t }: { ask?: React.ReactNode; rows: SearchRow[]; locale: Locale; t: Labels }) {
   const router = useRouter();
   const s = t.search;
   const [mode, setMode] = useState<SearchMode>("buy");
@@ -115,6 +115,7 @@ export function SearchBar({ rows, locale, t }: { rows: SearchRow[]; locale: Loca
             {s.tabs[m]}
           </button>
         ))}
+        {ask}
       </div>
       <div className="mt-1.5 grid grid-cols-2 gap-x-1 lg:grid-cols-[1.35fr_1fr_0.8fr_1.1fr_auto] lg:items-center">
         <Field label={s.area} value={area} onChange={setArea}>

@@ -5,6 +5,7 @@ import { fill } from "@/i18n/fill";
 import { AccentHeading } from "@/components/ui/AccentHeading";
 import type { SearchRow } from "@/lib/data";
 import { mediaUrl } from "@/lib/media";
+import { AskButton } from "@/components/chat/AskButton";
 import { SearchBar } from "./SearchBar";
 
 export function Hero({ image, credit, rows, locale, t }: { image: string; credit: string; rows: SearchRow[]; locale: Locale; t: Dictionary }) {
@@ -19,7 +20,7 @@ export function Hero({ image, credit, rows, locale, t }: { image: string; credit
           <p className="mt-5 max-w-[30ch] text-lg leading-snug sm:text-xl lg:mt-7">{t.hero.sub}</p>
         </div>
         <div className="mt-24">
-          <SearchBar rows={rows} locale={locale} t={{ search: t.search, types: t.types, places: t.places }} />
+          <SearchBar ask={<AskButton label={t.chat.open} />} rows={rows} locale={locale} t={{ search: t.search, types: t.types, places: t.places }} />
         </div>
       </div>
       <p className="mx-auto max-w-[112rem] px-4 pt-3 text-[0.8125rem] text-muted">{fill(t.hero.credit, { name: credit })}</p>

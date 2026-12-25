@@ -3,7 +3,8 @@ import { Fraunces, IBM_Plex_Sans_Arabic, Inter, Markazi_Text } from "next/font/g
 import { notFound } from "next/navigation";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
+import { FloatingActions } from "@/components/layout/FloatingActions";
+import { chatText } from "@/components/chat/text";
 import { MotionProvider } from "@/components/ui/Motion";
 import { UiProvider } from "@/components/ui/UiProvider";
 import { dictionary } from "@/i18n";
@@ -50,7 +51,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
             <Header locale={locale} t={t} />
             <main id="main" tabIndex={-1} className="outline-none">{children}</main>
             <Footer locale={locale} t={t} />
-            <WhatsAppButton href={whatsapp(site.whatsapp, t.whatsapp.greeting)} label={t.whatsapp.label} />
+            <FloatingActions whatsapp={whatsapp(site.whatsapp, t.whatsapp.greeting)} label={t.whatsapp.label} locale={locale} t={{ chat: chatText(t.chat), enquiry: t.enquiry }} />
           </UiProvider>
         </MotionProvider>
       </body>
